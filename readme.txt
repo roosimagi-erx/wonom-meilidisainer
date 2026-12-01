@@ -4,7 +4,7 @@ Tags: woocommerce, email, template, editor, transactional
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.15
+Stable tag: 1.0.16
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,10 @@ Emails go back to the WooCommerce default design. Your design stays in the datab
 == Changelog ==
 
 Entries up to 0.23.0 are in Estonian — that was the source language until 0.24.0.
+
+= 1.0.16 =
+* **The access token for a private repository is sent to that repository only.** The updater decided whether a GitHub request was its own by checking that the address started with the repository name. A second repository whose name began the same way (`owner/name-other`) matched as well, so a request for it would have carried the token too. The check now requires the full repository name.
+* Nothing else changes: emails, the designer and the update check itself work as in 1.0.15.
 
 = 1.0.15 =
 * **Fix: the safety net from 1.0.14 did not really fall back to WooCommerce's template.** WooCommerce remembers where it found each template for the rest of the request. So when an email was rebuilt after an error, it was handed the design's header again and came out without a footer — the email was sent and the error was logged, but it was not the default email. The rebuild now uses WooCommerce's own templates, and the error is logged once instead of twice. Found on the test site before 1.0.14 reached a live shop.

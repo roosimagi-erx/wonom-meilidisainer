@@ -5,7 +5,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-22 13:03+0000\n"
+"POT-Creation-Date: 2026-12-01 22:28+0000\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: wonom-meilidisainer\n"
 
@@ -685,7 +685,7 @@ msgstr ""
 msgid "Insert a variable"
 msgstr ""
 
-#: includes/class-wmd-updater.php:657
+#: includes/class-wmd-updater.php:659
 msgid "Installed version %s."
 msgstr ""
 
@@ -1461,11 +1461,11 @@ msgstr ""
 msgid "The translation service sent back a different number of texts than we asked for."
 msgstr ""
 
-#: includes/class-wmd-updater.php:639
+#: includes/class-wmd-updater.php:641
 msgid "The update failed. Check file permissions or install the ZIP by hand."
 msgstr ""
 
-#: includes/class-wmd-updater.php:555
+#: includes/class-wmd-updater.php:557
 msgid "The update source did not respond."
 msgstr ""
 
@@ -1485,7 +1485,7 @@ msgstr ""
 msgid "There is no content in this language yet, so this email goes out with the WooCommerce content. Add blocks below."
 msgstr ""
 
-#: includes/class-wmd-updater.php:562
+#: includes/class-wmd-updater.php:564
 msgid "There is no newer version."
 msgstr ""
 
@@ -1721,7 +1721,7 @@ msgstr ""
 msgid "You can pick the value under the { } button — the real fields of this order are there too, such as the tracking code."
 msgstr ""
 
-#: includes/class-wmd-updater.php:549
+#: includes/class-wmd-updater.php:551
 msgid "You do not have permission to update plugins."
 msgstr ""
 

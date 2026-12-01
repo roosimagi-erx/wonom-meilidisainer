@@ -503,9 +503,11 @@ class WMD_Updater {
 
 		// Ainult oma hoidla päringutele. Ilma selleta saaks iga teine plugin,
 		// mis GitHubi API-t kasutab, selle saidi isikliku võtme kaasa.
+		// Lõpu kaldkriips on vajalik: ilma selleta sobiks ka hoidla, mille nimi
+		// algab samamoodi (omanik/nimi-teine).
 		$repo = trim( (string) get_option( 'wmd_update_repo', '' ), " \t\n\r/" );
 
-		if ( '' === $repo || false === strpos( $url, '/repos/' . $repo ) ) {
+		if ( '' === $repo || false === strpos( $url, '/repos/' . $repo . '/' ) ) {
 			return $args;
 		}
 
