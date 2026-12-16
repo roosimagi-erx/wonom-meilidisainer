@@ -195,6 +195,10 @@ class WMD_Admin {
 				'assetsUrl'   => WMD_URL . 'assets/',
 			)
 		);
+
+		// Teise plugina ploki kanvase-renderdaja (WMDRender.registerBlock) laeb
+		// siin, sõltuvusega 'wmd-renderer'.
+		do_action( 'wmd_enqueue_assets' );
 	}
 
 	/**

@@ -4,7 +4,7 @@ Tags: woocommerce, email, template, editor, transactional
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.16
+Stable tag: 1.0.17
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,13 @@ Emails go back to the WooCommerce default design. Your design stays in the datab
 == Changelog ==
 
 Entries up to 0.23.0 are in Estonian — that was the source language until 0.24.0.
+
+= 1.0.17 =
+* **Other plugins can add their own block and their own email starting blocks.** Made for Wonom Kinkekaardid 0.1.4 (gift card codes), but general:
+  * `wmd_block_types` adds a block type, `wmd_render_block` renders it in the real email, and `WMDRender.registerBlock()` renders it on the canvas (the script is enqueued on `wmd_enqueue_assets`). An added block can be limited to some emails (`emails`). Built-in block types cannot be overwritten.
+  * An email in `wmd_email_list` can say `order_blocks => false`: the order blocks (products, totals, addresses and so on) are not offered for it. With `default_body` set, "Build the whole email" and "Load the WooCommerce content as blocks" start from those blocks instead of splitting up the WooCommerce content.
+  * `wmd_preview_data` sends another plugin's data to the canvas, and the action `wmd_designer_request` tells it that the request is the designer's preview, canvas or test email, not a real email.
+* Nothing changes for the emails that are already designed: the built-in blocks, emails and settings work as in 1.0.16.
 
 = 1.0.16 =
 * **The access token for a private repository is sent to that repository only.** The updater decided whether a GitHub request was its own by checking that the address started with the repository name. A second repository whose name began the same way (`owner/name-other`) matched as well, so a request for it would have carried the token too. The check now requires the full repository name.

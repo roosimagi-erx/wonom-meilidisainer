@@ -1,0 +1,24 @@
+name: PHP syntax
+
+# php -l on PHP 7.4 and 8.3 for every push. Added in 1.0.17: there is no PHP on the
+# machine the plugin is written on, so this is the syntax check before a release.
+on:
+  push:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: php -l
+        run: |
+          php -v | head -n 1
+          find . -name '*.php' -print0 | xargs -0 -n1 php -l

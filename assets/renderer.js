@@ -18,6 +18,10 @@
 	// Plugina assets-kausta aadress, et ikoonipildid leiaksid tee eelvaatesse.
 	var assetsUrl = '';
 
+	// Teiste pluginate plokkide renderdajad (WMDRender.registerBlock). PHP pool
+	// on filter wmd_render_block; mõlemad peavad tegema sama HTML-i.
+	var extRenderers = {};
+
 	// Plokkide vaikeväärtused tüübi kaupa. Vanas kujunduses salvestatud plokil
 	// võivad uued väljad puududa; ilma vaikeväärtuseta tuleks kanvasele
 	// „undefined". Kujundaja annab need full() kaudu kaasa.
@@ -571,7 +575,20 @@
 				break;
 
 			default:
-				return '';
+				if ( ! extRenderers[ b.type ] ) {
+					return '';
+				}
+
+				// Teise plugina plokk. Viga selle koodis ei tohi kanvast maha võtta.
+				try {
+					body = String( extRenderers[ b.type ]( p, brand, ctx, { esc: esc, escAttr: escAttr, style: style, tags: tags } ) || '' );
+				} catch ( err ) {
+					body = '';
+				}
+
+				if ( ! body ) {
+					return '';
+				}
 		}
 
 		return '<tr data-wmd-block="' + escAttr( b.id ) + '"><td style="' + escAttr( style( cell ) ) + '">' + body + '</td></tr>';
@@ -1198,11 +1215,25 @@
 		return out;
 	}
 
+	/**
+	 * Teise plugina ploki renderdaja kanvasel.
+	 *
+	 * @param {string}   type Ploki tüüp (sama mis filtris wmd_block_types).
+	 * @param {Function} fn   ( props, brand, ctx, helpers ) => HTML. ctx.__ext
+	 *                        on serveri filtri wmd_preview_data vastus.
+	 */
+	function registerBlock( type, fn ) {
+		if ( typeof type === 'string' && typeof fn === 'function' ) {
+			extRenderers[ type ] = fn;
+		}
+	}
+
 	global.WMDRender = {
 		full: full,
 		blocks: blocks,
 		sampleBody: sampleBody,
 		tags: tags,
 		esc: esc,
+		registerBlock: registerBlock,
 	};
 }( window ) );

@@ -348,6 +348,13 @@ function wmd_brand_groups() {
 /**
  * Plokitüübid ja nende väljad.
  *
+ * Teine plugin saab filtriga `wmd_block_types` lisada oma ploki. Lisaploki
+ * kirjes võib olla:
+ * - `emails` (massiiv): kirjad, kus plokki pakutakse. Puudub = kõigis kirjades.
+ * - `woo` (bool): plokk vajab tellimust, päises ja jaluses seda ei pakuta.
+ * Ploki sisu teeb filter `wmd_render_block` (päris kiri) ja kujundaja kanvasel
+ * `WMDRender.registerBlock()` (assets/renderer.js).
+ *
  * @return array<string,array>
  */
 function wmd_block_types() {
@@ -988,6 +995,22 @@ function wmd_block_types() {
 		),
 	);
 
+	// Lisaplokid teistelt pluginatelt. Oma tüüpe üle kirjutada ei lasta, et
+	// vale filter ei saaks olemasolevaid kirju katki teha.
+	$own   = $cached;
+	$extra = apply_filters( 'wmd_block_types', array(), $own );
+
+	if ( is_array( $extra ) ) {
+		foreach ( $extra as $type => $def ) {
+			if ( ! is_string( $type ) || isset( $own[ $type ] ) || ! is_array( $def ) || empty( $def['fields'] ) || ! is_array( $def['fields'] ) ) {
+				continue;
+			}
+
+			$def['ext']      = true;
+			$cached[ $type ] = $def;
+		}
+	}
+
 	return $cached;
 }
 
@@ -1187,6 +1210,13 @@ function wmd_block_defaults( $type ) {
 
 /**
  * WooCommerce'i meilid, mida kujundaja katab. Võti on WC_Email->id.
+ *
+ * Teise plugina kiri (filter `wmd_email_list`) võib lisaks anda:
+ * - `order_blocks` => false: tellimuse plokke (Tooted, Kokkuvõte, Aadressid
+ *   jne) selle kirja sisus ei pakuta. Kiri ise käib ikka tellimuse pealt.
+ * - `default_body` => plokid: nendega algab „Terve meil ise" ja „Lae
+ *   WooCommerce'i sisu plokkidena" annab need, mitte WooCommerce'i sisu
+ *   tükeldust. Plokk on kujul array( 'type' => ..., 'props' => array( ... ) ).
  *
  * @return array<string,array>
  */

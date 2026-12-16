@@ -650,7 +650,14 @@ class WMD_Render {
 				break;
 
 			default:
-				return '';
+				// Teise plugina plokk (vt wmd_block_types). Tühi vastus = plokki
+				// selles kirjas ei näidata.
+				$body = (string) apply_filters( 'wmd_render_block', '', $type, $p, $brand, $ctx );
+
+				if ( '' === $body ) {
+					return '';
+				}
+				break;
 		}
 
 		return '<tr><td ' . self::attr( array( 'style' => self::style( $cell ) ) ) . '>' . $body . '</td></tr>';

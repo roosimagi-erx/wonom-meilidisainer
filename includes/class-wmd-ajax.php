@@ -278,6 +278,8 @@ class WMD_Ajax {
 			$email_id = key( $list );
 		}
 
+		self::designer_request( $email_id );
+
 		$was = self::switch_lang( self::posted_lang() );
 
 		$design = self::posted_design();
@@ -324,6 +326,19 @@ class WMD_Ajax {
 	}
 
 	/**
+	 * Annab teistele pluginatele teada, et see päring on kujundajast
+	 * (eelvaade, kanvas või testmeil), mitte päris kiri.
+	 *
+	 * Nii saab näiteks kinkekaardi plugin näidata näidiskoode tellimusel,
+	 * millel päris koode ei ole. Päris kirjades seda sündmust ei ole.
+	 *
+	 * @param string $email_id Meil.
+	 */
+	protected static function designer_request( $email_id ) {
+		do_action( 'wmd_designer_request', $email_id );
+	}
+
+	/**
 	 * Ainult WooCommerce'i enda sisuosa, ilma meie päise ja jaluseta.
 	 *
 	 * Kujundaja paneb selle oma kanvasel plokkide vahele, et sa näeksid päris
@@ -340,6 +355,8 @@ class WMD_Ajax {
 		if ( ! isset( $list[ $email_id ] ) ) {
 			$email_id = key( $list );
 		}
+
+		self::designer_request( $email_id );
 
 		// Keel enne kujundust: set_cache ehitab kihid valitud keele järgi.
 		$was = self::switch_lang( self::posted_lang() );
@@ -414,6 +431,8 @@ class WMD_Ajax {
 				'ctx'    => array_filter( $ctx, 'is_scalar' ),
 				'parts'  => $parts,
 				'addr'   => $order ? WMD_Render::address_data( $order ) : null,
+				// Teise plugina ploki andmed kanvasele (vt wmd_block_types).
+				'ext'    => (array) apply_filters( 'wmd_preview_data', array(), $email_id, $order ),
 				'why'    => ( $needs_html && '' === $html ) ? __( 'WooCommerce content could not be rendered.', 'wonom-meilidisainer' ) : '',
 			)
 		);
@@ -882,6 +901,8 @@ class WMD_Ajax {
 		if ( ! isset( $list[ $email_id ] ) ) {
 			$email_id = key( $list );
 		}
+
+		self::designer_request( $email_id );
 
 		// Testmeil saadetakse alati salvestatud kujundusega, et vältida üllatusi.
 		$design = self::posted_design();

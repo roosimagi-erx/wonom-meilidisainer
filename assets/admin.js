@@ -686,6 +686,7 @@
 				__parts: ( wc && wc.parts ) || null,
 				__fields: ( wc && wc.fields ) || null,
 				__addr: ( wc && wc.addr ) || null,
+				__ext: ( wc && wc.ext ) || null,
 			}
 		);
 	}
@@ -847,6 +848,7 @@
 				addr: res.addr || null,
 				ctx: res.ctx || {},
 				parts: res.parts || {},
+				ext: res.ext || {},
 				why: res.why || '',
 			};
 
@@ -1420,9 +1422,24 @@
 		// WooCommerce'i osi (tellimuse tabel, aadressid, tellimuse väljad) pakume
 		// ainult meili sisus — päises ja jaluses pole neil tellimust, mida näidata.
 		var allowWoo = zone !== 'header' && zone !== 'footer';
+		var emailDef = cfg.emails[ state.email ] || {};
 
 		var palette = Object.keys( cfg.blockTypes ).filter( function ( type ) {
-			return allowWoo || ! cfg.blockTypes[ type ].woo;
+			var def = cfg.blockTypes[ type ];
+
+			// Teise plugina plokk: ainult meili sisus ja ainult oma kirjades.
+			// Päis ja jalus on kõigil kirjadel ühised.
+			if ( def.ext ) {
+				return allowWoo && ( ! def.emails || def.emails.indexOf( state.email ) !== -1 );
+			}
+
+			// Kiri, millel pole tellimuse sisu (nt kinkekaardi koodid), ei paku
+			// tellimuse plokke — neid poleks seal millegagi täita.
+			if ( def.woo && emailDef.order_blocks === false ) {
+				return false;
+			}
+
+			return allowWoo || ! def.woo;
 		} ).map( function ( type ) {
 			var def = cfg.blockTypes[ type ];
 			return '<button type="button" class="wmd-add" data-add="' + esc( zone ) + '|' + esc( type ) + '">' +
@@ -1838,6 +1855,22 @@
 	 * @param {Function} done Saab plokkide massiivi; tühi massiiv = ei saanud.
 	 */
 	function loadWcBlocks( done ) {
+		// Teise plugina kiri võib anda oma algplokid (wmd_email_list →
+		// default_body). Siis ei tükelda me WooCommerce'i sisu, sest see ei
+		// koosneks selle kirja jaoks õigetest plokkidest.
+		var own = ( cfg.emails[ state.email ] || {} ).default_body;
+
+		if ( own && own.length ) {
+			done( own.filter( function ( b ) {
+				return b && cfg.blockTypes[ b.type ];
+			} ).map( function ( b ) {
+				var block = makeBlock( b.type );
+				Object.assign( block.props, JSON.parse( JSON.stringify( b.props || {} ) ) );
+				return block;
+			} ) );
+			return;
+		}
+
 		var probe = JSON.parse( JSON.stringify( state.design ) );
 
 		probe.emails[ state.email ] = probe.emails[ state.email ] || {};
