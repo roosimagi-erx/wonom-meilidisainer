@@ -49,7 +49,8 @@ WooCommerce oma malle uuendab.
   märgistatud ja selle küljes on nupp „Võta üle".
 - **Muutujad** — `{{customer_first_name}}`, `{{order_number}}`, `{{order_total}}`,
   `{{order_url}}` jt, valikuna nupu alt. Lisaks `{{meta:võti}}`, millega saab
-  igasse teksti tuua suvalise tellimuse välja.
+  igasse teksti tuua suvalise tellimuse välja. Montonio saadetise valmis
+  jälgimislink on `{{montonio_tracking_link}}` (tühi, kui saadetist ei ole).
 - **Eelvaate tellimus** — vali ülaribalt, millise päris tellimuse andmetega
   kirja näidatakse. Nii saab kontrollida, kuidas meil eri makseviiside puhul
   välja näeb. Sama valik kehtib testmeili saatmisel.

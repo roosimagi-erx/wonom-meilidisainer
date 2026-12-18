@@ -97,6 +97,7 @@ class WMD_Tags {
 			'payment_method'       => array( 'payment', __( 'Payment method name', 'wonom-meilidisainer' ), __( 'Bank transfer', 'wonom-meilidisainer' ) ),
 			'payment_method_id'    => array( 'payment', __( 'Payment method ID', 'wonom-meilidisainer' ), 'bacs' ),
 			'shipping_method'      => array( 'payment', __( 'Shipping method', 'wonom-meilidisainer' ), __( 'Parcel locker', 'wonom-meilidisainer' ) ),
+			'montonio_tracking_link' => array( 'payment', __( 'Montonio tracking link', 'wonom-meilidisainer' ), 'https://tracking.montonio.com/abc-def-ghij' ),
 
 			// Konto. Need on olemas ainult kontomeilides (uus konto, parooli
 			// lähtestamine) — tellimusmeilides jäävad tühjaks.
@@ -331,6 +332,94 @@ class WMD_Tags {
 	}
 
 	/**
+	 * Montonio saadetise jälgimislink.
+	 *
+	 * Montonio WooCommerce'i plugin salvestab saadetise valmis lingi (Montonio
+	 * API väli `trackingLink`) tellimuse välja `_montonio_tracking_info` kujul
+	 * `<a href="LINK">KOOD</a><br>`, iga paki kohta üks. Sama tekst on tarnerea
+	 * väljas `tracking_codes`. Siit tuleb esimese paki link.
+	 *
+	 * Linki ei panda kunagi ise vedaja koodist kokku — Montonio teatel sellised
+	 * aadressid ei tööta. Kui salvestatud linki ei ole, on väärtus tühi ja
+	 * „peida tühjad read" saab rea ära peita.
+	 *
+	 * @param WC_Order $order Tellimus.
+	 * @return string Aadress või tühi string.
+	 */
+	public static function montonio_tracking_link( $order ) {
+		if ( ! $order || ! is_callable( array( $order, 'get_meta' ) ) ) {
+			return '';
+		}
+
+		$url = self::first_link( $order->get_meta( '_montonio_tracking_info', true ) );
+
+		if ( '' !== $url || ! is_callable( array( $order, 'get_items' ) ) ) {
+			return $url;
+		}
+
+		// Vanematel tellimustel on jälgimisinfo ainult tarnerea küljes.
+		foreach ( (array) $order->get_items( 'shipping' ) as $item ) {
+			if ( ! is_object( $item ) || ! is_callable( array( $item, 'get_meta' ) ) ) {
+				continue;
+			}
+
+			$url = self::first_link( $item->get_meta( 'tracking_codes', true ) );
+
+			if ( '' !== $url ) {
+				return $url;
+			}
+		}
+
+		return '';
+	}
+
+	/**
+	 * Esimene veebiaadress välja väärtusest.
+	 *
+	 * Väärtus on kas valmis HTML (`<a href="…">`) või aadress ise. Muu tekst
+	 * (näiteks ainult vedaja kood) annab tühja stringi.
+	 *
+	 * @param mixed $value Välja toores väärtus.
+	 * @return string
+	 */
+	protected static function first_link( $value ) {
+		if ( ! is_string( $value ) ) {
+			return '';
+		}
+
+		$value = trim( $value );
+
+		if ( '' === $value ) {
+			return '';
+		}
+
+		$found = array();
+
+		if ( preg_match_all( '/<a\b[^>]*?\bhref\s*=\s*(["\'])(.*?)\1/is', $value, $m ) ) {
+			$found = $m[2];
+		} elseif ( false === strpos( $value, '<' ) ) {
+			$found = array( $value );
+		}
+
+		foreach ( $found as $href ) {
+			// Salvestatud HTML-is on & kujul &#038; — lingi sees peab see olema &.
+			$href = trim( html_entity_decode( (string) $href, ENT_QUOTES, 'UTF-8' ) );
+
+			if ( ! preg_match( '#^https?://[^\s/]+\S*$#i', $href ) ) {
+				continue;
+			}
+
+			$href = esc_url_raw( $href, array( 'http', 'https' ) );
+
+			if ( '' !== $href ) {
+				return $href;
+			}
+		}
+
+		return '';
+	}
+
+	/**
 	 * Kontekst päris tellimusest.
 	 *
 	 * @param WC_Order|null $order Tellimus.
@@ -396,6 +485,8 @@ class WMD_Tags {
 		$ctx['payment_method']    = $order->get_payment_method_title();
 		$ctx['payment_method_id'] = $order->get_payment_method();
 		$ctx['shipping_method']   = $order->get_shipping_method();
+
+		$ctx['montonio_tracking_link'] = self::montonio_tracking_link( $order );
 
 		// WooCommerce'i plokid ja {{meta:...}} vajavad tellimust ennast.
 		$ctx['__order'] = $order;

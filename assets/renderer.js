@@ -830,7 +830,13 @@
 
 			var shown = esc( value || '—' );
 
-			if ( row.link && value ) {
+			// Sama reegel mis PHP-s: kui link koosneb märgendist ja see jääb
+			// tühjaks (nt {{montonio_tracking_link}}), on väärtus tavaline tekst.
+			var href = ( row.link && value )
+				? tags( String( row.link ).replace( /\{\{value\}\}/g, encodeURIComponent( value ) ), ctx ).trim()
+				: '';
+
+			if ( href ) {
 				shown = '<a style="color:' + escAttr( brand.accent ) + ';">' + esc( value ) + '</a>';
 			}
 

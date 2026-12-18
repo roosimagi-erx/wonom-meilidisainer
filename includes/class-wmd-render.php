@@ -624,8 +624,12 @@ class WMD_Render {
 				$link  = trim( (string) $p['link'] );
 
 				if ( '' !== $link && '—' !== $value ) {
-					$url   = str_replace( '{{value}}', rawurlencode( $value ), $link );
-					$shown = '<a href="' . esc_url( WMD_Tags::replace( $url, $ctx ) ) . '" style="color:' . esc_attr( $brand['accent'] ) . ';">' . esc_html( $value ) . '</a>';
+					$url = trim( WMD_Tags::replace( str_replace( '{{value}}', rawurlencode( $value ), $link ), $ctx ) );
+
+					// Tühjaks jäänud märgendiga link (vt details_block) jääb tekstiks.
+					if ( '' !== $url ) {
+						$shown = '<a href="' . esc_url( $url ) . '" style="color:' . esc_attr( $brand['accent'] ) . ';">' . esc_html( $value ) . '</a>';
+					}
 				}
 
 				$cell['text-align'] = $p['align'];
@@ -875,8 +879,14 @@ class WMD_Render {
 			$link  = trim( (string) $row['link'] );
 
 			if ( '' !== $link && '' !== $value ) {
-				$url   = WMD_Tags::replace( str_replace( '{{value}}', rawurlencode( $value ), $link ), $ctx );
-				$shown = '<a href="' . esc_url( $url ) . '" style="color:' . esc_attr( $brand['accent'] ) . ';">' . esc_html( $value ) . '</a>';
+				$url = trim( WMD_Tags::replace( str_replace( '{{value}}', rawurlencode( $value ), $link ), $ctx ) );
+
+				// Link võib koosneda ainult märgendist, näiteks
+				// {{montonio_tracking_link}}. Kui see jääb tühjaks, läheb kirja
+				// väärtus tavalise tekstina — tühja aadressiga link ei viiks kuhugi.
+				if ( '' !== $url ) {
+					$shown = '<a href="' . esc_url( $url ) . '" style="color:' . esc_attr( $brand['accent'] ) . ';">' . esc_html( $value ) . '</a>';
+				}
 			}
 
 			$cells[] = array(

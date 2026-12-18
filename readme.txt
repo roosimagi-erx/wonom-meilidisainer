@@ -4,7 +4,7 @@ Tags: woocommerce, email, template, editor, transactional
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.17
+Stable tag: 1.0.18
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,11 @@ Emails go back to the WooCommerce default design. Your design stays in the datab
 == Changelog ==
 
 Entries up to 0.23.0 are in Estonian — that was the source language until 0.24.0.
+
+= 1.0.18 =
+* **New variable: `{{montonio_tracking_link}}`** — the ready-made tracking link of a Montonio shipment. The Montonio plugin saves the link on the order together with the tracking code (the `_montonio_tracking_info` field), but only the code could be read from that field, so the link had to be put together from the code. Montonio has announced that such self-made links stop working. In the "Order details (table)" block keep the code as the row's value and write `{{montonio_tracking_link}}` in the row's link field. With several parcels the first link is used. The link is never built from the code: when the order has no saved link, the variable is empty.
+* **A row whose link turns out empty is shown as plain text.** When the link field holds only a variable and that variable is empty, the value used to become a link with an empty address. An order without a shipment still loses the whole row when "Hide rows left empty" is on.
+* Nothing else changes: existing rows and links, including `{{value}}`, work as in 1.0.17.
 
 = 1.0.17 =
 * **Other plugins can add their own block and their own email starting blocks.** Made for Wonom Kinkekaardid 0.1.4 (gift card codes), but general:
