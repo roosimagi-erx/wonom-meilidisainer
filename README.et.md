@@ -64,6 +64,12 @@ WooCommerce oma malle uuendab.
   testaadressile. Klient ei saa midagi.
 - **Eksport ja import** — kogu kujundus ühes JSON-failis. Seadista ühes poes,
   impordi teise ja oled kohe sama seadistusega.
+- **Saatmise reeglid** (1.0.19) — kirja „Tellimus täidetud“ saab jätta
+  saatmata valitud tarneviisidega tellimustele, näiteks kui klient tuleb
+  kaubale ise järele. Kiri jääb saatmata ainult siis, kui tellimuse kõik
+  tarneread on valitud viisiga; tellimuse olek ja teised kirjad ei muutu ning
+  tellimusele jääb märkus. Vaikimisi väljas. Valik ei ole kujunduse osa,
+  seega import seda ei muuda.
 - **Automaatsed uuendused** GitHubi väljalasetest, ilma WordPress.org-ita.
   Uue versiooni saab paigaldada otse kujundajast, Pluginad-lehele minemata.
 
@@ -136,6 +142,7 @@ skriptid ja `on*`-atribuudid.
 | `wmd_block_types` (1.0.17) | lisab teise plugina ploki (`emails` = millistes kirjades seda pakutakse). Oma tüüpe üle kirjutada ei saa |
 | `wmd_render_block` (1.0.17) | teise plugina ploki HTML päris kirjas. Kanvasel teeb sama `WMDRender.registerBlock( tüüp, fn )`, skript laetakse tegevusel `wmd_enqueue_assets` |
 | `wmd_preview_data` (1.0.17) | teise plugina andmed kanvasele (`ctx.__ext`) |
+| `wmd_skip_completed_email` (1.0.19) | viimane sõna, kas „Tellimus täidetud“ kiri jääb ühele tellimusele saatmata (`$skip`, `$order`) |
 | `wmd_designer_request` (1.0.17, tegevus) | päring on kujundajast (eelvaade, kanvas, testmeil), mitte päris kiri |
 | `wmd_email_list` → `order_blocks => false`, `default_body` (1.0.17) | kirjal ei pakuta tellimuse plokke; „Terve meil ise“ algab kirja enda plokkidest |
 

@@ -2378,9 +2378,42 @@
 			'<p class="wmd-hint">' + __( 'The main switch for the whole plugin. Switched off, every email goes out as WooCommerce sends it. Whether the design reaches one particular email is decided by the switch on that email under Email content.', 'wonom-meilidisainer' ) + '</p></div></div></details>';
 	}
 
+	/**
+	 * Saatmise reegel: „Tellimus täidetud" kiri jääb valitud tarneviisiga
+	 * tellimusele saatmata. Vaikimisi ei ole ühtegi viisi valitud ja miski ei
+	 * muutu. See ei ole kujunduse osa, seega salvestub oma nupust.
+	 */
+	function rulesPanelHtml() {
+		var rules = cfg.rules || {};
+		var methods = rules.methods || [];
+		var picked = rules.skipCompleted || [];
+
+		if ( ! cfg.hasWoo || ! methods.length ) {
+			return '';
+		}
+
+		return '<details class="wmd-group"' + ( picked.length ? ' open' : '' ) + '><summary>' +
+			esc( __( 'Sending rules', 'wonom-meilidisainer' ) ) + ( picked.length ? ' · ' + picked.length : '' ) + '</summary><div class="wmd-group-body">' +
+
+			'<div class="wmd-field"><span class="wmd-label">' + esc( __( 'Do not send the "Order completed" email for these shipping methods', 'wonom-meilidisainer' ) ) + '</span>' +
+			methods.map( function ( method ) {
+				var on = picked.indexOf( method.id ) !== -1;
+
+				return '<label class="wmd-check"><input type="checkbox" class="wmd-rule-method" value="' + esc( method.id ) + '"' + ( on ? ' checked' : '' ) + ' /> ' +
+					esc( method.label ) + ' <code>' + esc( method.id ) + '</code></label>';
+			} ).join( '' ) +
+			'<p class="wmd-hint">' + esc( __( 'Nothing ticked = every order gets the email, as before. With a method ticked, the email is left unsent when every shipping line of the order uses a ticked method — for example an order the customer collects, which is marked completed when the parcel is packed, not when it is on its way. Only this one email is held back: the order status and everything that follows from it stay the same, and the order gets a note. Orders without shipping (for example gift cards only) and all other emails are not affected. Needs the main switch "Use the design on emails" to be on.', 'wonom-meilidisainer' ) ) + '</p></div>' +
+
+			'<div class="wmd-updates-actions">' +
+			'<button type="button" class="button button-primary wmd-rules-save">' + esc( __( 'Save the rule', 'wonom-meilidisainer' ) ) + '</button>' +
+			'</div>' +
+
+			'</div></details>';
+	}
+
 	function updatesPanelHtml() {
 		if ( ! cfg.canUpdate ) {
-			return masterPanelHtml() + backupPanelHtml() + machinePanelHtml() + '<div class="wmd-intro">' + __( 'Setting up updates needs permission to update plugins.', 'wonom-meilidisainer' ) + '</div>';
+			return masterPanelHtml() + rulesPanelHtml() + backupPanelHtml() + machinePanelHtml() + '<div class="wmd-intro">' + __( 'Setting up updates needs permission to update plugins.', 'wonom-meilidisainer' ) + '</div>';
 		}
 
 		var u = state.updates;
@@ -2400,7 +2433,7 @@
 
 		var canInstall = u.remote && u.remote !== u.current;
 
-		var html = masterPanelHtml() + backupPanelHtml() + machinePanelHtml();
+		var html = masterPanelHtml() + rulesPanelHtml() + backupPanelHtml() + machinePanelHtml();
 
 		html += '<details class="wmd-group" open><summary>' + __( 'Automatic updates', 'wonom-meilidisainer' ) + '</summary><div class="wmd-group-body">';
 		html += '<p class="wmd-hint">' + __( 'The plugin is not on WordPress.org, so updates come straight from your GitHub releases. WordPress shows the update notice on the ordinary Plugins page too.', 'wonom-meilidisainer' ) + '</p>';
@@ -2577,9 +2610,43 @@
 		} );
 	}
 
+	/**
+	 * Saatmise reegli salvestus.
+	 */
+	function bindRules() {
+		var save = root.querySelector( '.wmd-rules-save' );
+
+		if ( ! save ) {
+			return;
+		}
+
+		save.addEventListener( 'click', function () {
+			var methods = [];
+
+			root.querySelectorAll( '.wmd-rule-method' ).forEach( function ( box ) {
+				if ( box.checked ) {
+					methods.push( box.value );
+				}
+			} );
+
+			save.disabled = true;
+
+			post( 'wmd_save_rules', { methods: methods } ).then( function ( res ) {
+				cfg.rules = res.rules;
+				render();
+				toast( __( 'Saved', 'wonom-meilidisainer' ), 'ok' );
+			} ).catch( function ( err ) {
+				toast( err, 'error' );
+			} ).then( function () {
+				save.disabled = false;
+			} );
+		} );
+	}
+
 	function bindUpdates() {
 		bindBackup();
 		bindMachine();
+		bindRules();
 
 		var source = root.querySelector( '#wmd-u-source' );
 		if ( ! source ) {

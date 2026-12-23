@@ -38,6 +38,7 @@ you can edit.
 | **Live preview** | desktop and mobile, filled with a real order you pick |
 | **Test email** | sends the real WooCommerce email to a test address |
 | **Export / import** | the whole design in one file, to move it to another shop |
+| **Sending rules** | no "Order completed" email for chosen shipping methods (for example local pickup); off by default |
 | **Updates** | straight from your GitHub releases |
 
 ## Emails covered

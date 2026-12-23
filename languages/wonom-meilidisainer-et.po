@@ -5,12 +5,12 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-18 07:44+0000\n"
+"POT-Creation-Date: 2026-12-23 10:12+0000\n"
 "Language: et\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: wonom-meilidisainer\n"
 
-#: assets/admin.js:2398
+#: assets/admin.js:2431
 msgid " (installed "
 msgstr " (paigaldatud "
 
@@ -38,7 +38,7 @@ msgstr "%d teksti tõlgitud — loe üle ja paranda, mis vajab."
 msgid "(no note)"
 msgstr "(märkust ei ole)"
 
-#: assets/admin.js:3855
+#: assets/admin.js:3922
 msgid "). Check the server error log."
 msgstr "). Vaata serveri vealogi."
 
@@ -54,7 +54,7 @@ msgstr "+ Lisa rida"
 msgid ", not the real text"
 msgstr ", mitte päris tekst"
 
-#: assets/admin.js:2396
+#: assets/admin.js:2429
 msgid ", source "
 msgstr ", allikas "
 
@@ -90,7 +90,7 @@ msgstr "Klõps kopeerib muutuja — saad selle kleepida ükskõik millisesse vä
 msgid "Accent colour (links)"
 msgstr "Aktsentvärv (lingid)"
 
-#: assets/admin.js:2420
+#: assets/admin.js:2453
 msgid "Access token"
 msgstr "Juurdepääsuvõti"
 
@@ -146,15 +146,15 @@ msgstr "Automaatne tõlge ei ole seadistatud. Lisa DeepL-i võti Seaded alt."
 msgid "Automatic translation is not set up. You can add a DeepL key under Settings — the free tier is plenty for email templates."
 msgstr "Automaatne tõlge ei ole seadistatud. DeepL-i võtme saad lisada Seaded alt — tasuta tasemest jagub meilimallide jaoks küll."
 
-#: assets/admin.js:2405
+#: assets/admin.js:2438
 msgid "Automatic updates"
 msgstr "Automaatsed uuendused"
 
-#: assets/admin.js:2392
+#: assets/admin.js:2425
 msgid "Automatic updates are switched off."
 msgstr "Automaatsed uuendused on välja lülitatud."
 
-#: assets/admin.js:2398
+#: assets/admin.js:2431
 msgid "Available: "
 msgstr "Saadaval on "
 
@@ -186,7 +186,7 @@ msgstr "Arve- ja tarneaadress"
 msgid "Bold"
 msgstr "Rasvane"
 
-#: assets/admin.js:2721
+#: assets/admin.js:2788
 msgid "Brand"
 msgstr "Bränd"
 
@@ -222,11 +222,11 @@ msgstr "Tühistatud tellimus (poele)"
 msgid "Change"
 msgstr "Vaheta"
 
-#: assets/admin.js:2429 assets/admin.js:2667
+#: assets/admin.js:2462 assets/admin.js:2734
 msgid "Check now"
 msgstr "Kontrolli kohe"
 
-#: assets/admin.js:2654
+#: assets/admin.js:2721
 msgid "Checking…"
 msgstr "Kontrollin…"
 
@@ -234,7 +234,7 @@ msgstr "Kontrollin…"
 msgid "Choose a file…"
 msgstr "Vali fail…"
 
-#: assets/admin.js:1217 assets/admin.js:1362 assets/admin.js:3772
+#: assets/admin.js:1217 assets/admin.js:1362 assets/admin.js:3839
 msgid "Choose image"
 msgstr "Vali pilt"
 
@@ -242,7 +242,7 @@ msgstr "Vali pilt"
 msgid "City"
 msgstr "Linn"
 
-#: assets/admin.js:2680
+#: assets/admin.js:2747
 msgid "Click a block in the preview, or pick one from the list on the left, to make its settings appear here."
 msgstr "Klõpsa eelvaates mõnel plokil või vali see vasakust nimekirjast, et selle seaded siia ilmuksid."
 
@@ -298,7 +298,7 @@ msgstr "Puuvillane T-särk, M"
 msgid "Could not fetch the WooCommerce content."
 msgstr "Ei saanud WooCommerce'i sisu kätte."
 
-#: assets/admin.js:2394
+#: assets/admin.js:2427
 msgid "Could not get a version from the source. Check the repository name, the release and the token."
 msgstr "Allikast ei saanud versiooni kätte. Kontrolli hoidla nime, väljalaset ja võtit."
 
@@ -362,7 +362,7 @@ msgstr "DeepL-i võti"
 msgid "DeepL refused the key. Check that you copied it whole."
 msgstr "DeepL ei võtnud võtit vastu. Kontrolli, kas kopeerisid selle tervikuna."
 
-#: assets/admin.js:1225 assets/admin.js:1414 assets/admin.js:2711
+#: assets/admin.js:1225 assets/admin.js:1414 assets/admin.js:2778
 msgid "Delete"
 msgstr "Kustuta"
 
@@ -370,7 +370,7 @@ msgstr "Kustuta"
 msgid "Delete row"
 msgstr "Kustuta rida"
 
-#: assets/admin.js:3457
+#: assets/admin.js:3524
 msgid "Delete this block?"
 msgstr "Kustutan selle ploki?"
 
@@ -382,7 +382,7 @@ msgstr "Näidispood"
 msgid "Design"
 msgstr "Kujunda"
 
-#: assets/admin.js:2508
+#: assets/admin.js:2541
 msgid "Design downloaded"
 msgstr "Kujundus laaditi alla"
 
@@ -390,7 +390,7 @@ msgstr "Kujundus laaditi alla"
 msgid "Design emails"
 msgstr "Kujunda meilid"
 
-#: assets/admin.js:2484
+#: assets/admin.js:2517
 msgid "Design imported"
 msgstr "Kujundus imporditud"
 
@@ -398,7 +398,7 @@ msgstr "Kujundus imporditud"
 msgid "Design in use"
 msgstr "Kujunduse kasutamine"
 
-#: assets/admin.js:2790
+#: assets/admin.js:2857
 msgid "Desktop"
 msgstr "Arvuti"
 
@@ -418,6 +418,10 @@ msgstr "Kuvatav nimi"
 msgid "Divider"
 msgstr "Joon"
 
+#: assets/admin.js:2398
+msgid "Do not send the \"Order completed\" email for these shipping methods"
+msgstr "Kirja „Tellimus täidetud“ ei saadeta nende tarneviisidega"
+
 #: includes/helpers.php:775
 msgid "Do not show"
 msgstr "Ära näita"
@@ -434,7 +438,7 @@ msgstr "Laadi kujundus alla"
 msgid "Duplicate"
 msgstr "Kopeeri"
 
-#: assets/admin.js:2710
+#: assets/admin.js:2777
 msgid "Duplicate block"
 msgstr "Kopeeri plokk"
 
@@ -450,11 +454,11 @@ msgstr "Meilidisainer"
 msgid "Email background"
 msgstr "Meili taust"
 
-#: assets/admin.js:1560 assets/admin.js:2724
+#: assets/admin.js:1560 assets/admin.js:2791
 msgid "Email content"
 msgstr "Kirja sisu"
 
-#: assets/admin.js:2803
+#: assets/admin.js:2870
 msgid "Email preview"
 msgstr "Meili eelvaade"
 
@@ -466,11 +470,11 @@ msgstr "Meili laius (px)"
 msgid "Every variable you can use in the email."
 msgstr "Kõik muutujad, mida kirjas kasutada saab."
 
-#: assets/admin.js:2662
+#: assets/admin.js:2729
 msgid "Everything is up to date"
 msgstr "Kõik on värske"
 
-#: assets/admin.js:2396
+#: assets/admin.js:2429
 msgid "Everything is up to date — installed "
 msgstr "Kõik on värske — paigaldatud "
 
@@ -514,7 +518,7 @@ msgstr "Eesnimi"
 msgid "Font"
 msgstr "Kirjatüüp"
 
-#: assets/admin.js:2723
+#: assets/admin.js:2790
 msgid "Footer"
 msgstr "Jalus"
 
@@ -550,11 +554,11 @@ msgstr "Vahe piltide vahel (px)"
 msgid "Get one free at deepl.com/pro-api — choose the free plan. A free key ends with :fx."
 msgstr "Tasuta võtme saad aadressilt deepl.com/pro-api — vali tasuta pakett. Tasuta võti lõpeb :fx."
 
-#: assets/admin.js:2411
+#: assets/admin.js:2444
 msgid "GitHub release"
 msgstr "GitHubi väljalase"
 
-#: assets/admin.js:2416
+#: assets/admin.js:2449
 msgid "GitHub repository"
 msgstr "GitHubi hoidla"
 
@@ -566,7 +570,7 @@ msgstr "Lõppsumma rasvaselt"
 msgid "HTML"
 msgstr "HTML"
 
-#: assets/admin.js:2722
+#: assets/admin.js:2789
 msgid "Header"
 msgstr "Päis"
 
@@ -626,7 +630,7 @@ msgstr "Ikooni suurus (px)"
 msgid "Image"
 msgstr "Pilt"
 
-#: assets/admin.js:3762
+#: assets/admin.js:3829
 msgid "Image address"
 msgstr "Pildi aadress"
 
@@ -658,7 +662,7 @@ msgstr "Pildid lõigatakse keskelt ühesuuruseks, et rida oleks sirge. „Origin
 msgid "Images side by side"
 msgstr "Pildid kõrvuti"
 
-#: assets/admin.js:2486
+#: assets/admin.js:2519
 msgid "Import failed"
 msgstr "Import ebaõnnestus"
 
@@ -666,7 +670,7 @@ msgstr "Import ebaõnnestus"
 msgid "Import the pasted JSON"
 msgstr "Impordi kleebitud JSON"
 
-#: assets/admin.js:2473
+#: assets/admin.js:2506
 msgid "Importing overwrites the whole current design — brand, header, footer, every email and the payment instructions. Continue?"
 msgstr "Import kirjutab kogu praeguse kujunduse üle — bränd, päis, jalus, kõik meilid ja makseviiside juhised. Jätkan?"
 
@@ -690,11 +694,11 @@ msgstr "Lisa muutuja"
 msgid "Installed version %s."
 msgstr "Paigaldatud versioon %s."
 
-#: assets/admin.js:2626
+#: assets/admin.js:2693
 msgid "Installing…"
 msgstr "Paigaldan…"
 
-#: assets/admin.js:2438
+#: assets/admin.js:2471
 msgid "Installs the new version right here. The page reloads afterwards; save any unsaved changes first."
 msgstr "Paigaldab uue versiooni siinsamas. Leht laaditakse pärast uuesti; salvestamata muudatused salvesta enne ära."
 
@@ -702,7 +706,7 @@ msgstr "Paigaldab uue versiooni siinsamas. Leht laaditakse pärast uuesti; salve
 msgid "Internal shop emails"
 msgstr "Poe sisemised meilid"
 
-#: includes/class-wmd-ajax.php:898
+#: includes/class-wmd-ajax.php:915
 msgid "Invalid email address."
 msgstr "Vigane e-posti aadress."
 
@@ -738,7 +742,7 @@ msgstr "Suur pealkiri meilis"
 msgid "Last name"
 msgstr "Perenimi"
 
-#: assets/admin.js:2774
+#: assets/admin.js:2841
 msgid "Latest order in the shop"
 msgstr "Poe viimane tellimus"
 
@@ -782,7 +786,7 @@ msgstr "Link (valikuline)"
 msgid "Link (optional), {{value}} = the value"
 msgstr "Link (valikuline), {{value}} = väärtus"
 
-#: assets/admin.js:3607
+#: assets/admin.js:3674
 msgid "Link address"
 msgstr "Lingi aadress"
 
@@ -794,7 +798,7 @@ msgstr "Link klõpsamisel"
 msgid "Link, for example the category address"
 msgstr "Link, nt kategooria aadress"
 
-#: assets/admin.js:1251 assets/admin.js:3263
+#: assets/admin.js:1251 assets/admin.js:3330
 msgid "Load product categories"
 msgstr "Lae tootekategooriad"
 
@@ -802,11 +806,11 @@ msgstr "Lae tootekategooriad"
 msgid "Load the WooCommerce content as blocks"
 msgstr "Lae WooCommerce'i sisu plokkidena"
 
-#: includes/class-wmd-admin.php:251
+#: includes/class-wmd-admin.php:254
 msgid "Loading the designer…"
 msgstr "Laen kujundajat…"
 
-#: assets/admin.js:1922 assets/admin.js:3255
+#: assets/admin.js:1922 assets/admin.js:3322
 msgid "Loading…"
 msgstr "Laen…"
 
@@ -834,7 +838,7 @@ msgstr "Logo laius (px)"
 msgid "Main heading size (px)"
 msgstr "Peapealkirja suurus (px)"
 
-#: assets/admin.js:2424
+#: assets/admin.js:2457
 msgid "Manifest address"
 msgstr "Manifesti aadress"
 
@@ -850,7 +854,7 @@ msgstr "Mari Tamm<br>Pikk 12-4<br>10123 Tallinn<br>Eesti"
 msgid "Medium"
 msgstr "Keskmine"
 
-#: assets/admin.js:2791
+#: assets/admin.js:2858
 msgid "Mobile"
 msgstr "Mobiil"
 
@@ -922,9 +926,13 @@ msgstr "Midagi ei leitud."
 msgid "Nothing is translated here yet — everything comes from %s."
 msgstr "Siin ei ole veel midagi tõlgitud — kõik tuleb %s keelest."
 
-#: assets/admin.js:2679
+#: assets/admin.js:2746
 msgid "Nothing selected"
 msgstr "Midagi pole valitud"
+
+#: assets/admin.js:2405
+msgid "Nothing ticked = every order gets the email, as before. With a method ticked, the email is left unsent when every shipping line of the order uses a ticked method — for example an order the customer collects, which is marked completed when the parcel is packed, not when it is on its way. Only this one email is held back: the order status and everything that follows from it stay the same, and the order gets a note. Orders without shipping (for example gift cards only) and all other emails are not affected. Needs the main switch \"Use the design on emails\" to be on."
+msgstr "Ühtegi linnukest ei ole = iga tellimus saab kirja nagu seni. Kui tarneviis on märgitud, jääb kiri saatmata siis, kui tellimuse kõik tarneread on märgitud viisiga — näiteks tellimus, millele klient tuleb ise järele ja mis märgitakse täidetuks siis, kui pakk on koos, mitte siis, kui see on teel. Saatmata jääb ainult see üks kiri: tellimuse olek ja kõik, mis sellest sõltub, jääb samaks ning tellimusele lisatakse märkus. Tarnereata tellimusi (näiteks ainult kinkekaart) ja teisi kirju see ei mõjuta. Töötab siis, kui peakraan „Kasuta kujundust kirjadel“ on sees."
 
 #: includes/helpers.php:944
 msgid "Number of columns"
@@ -934,7 +942,7 @@ msgstr "Veerge"
 msgid "Number of items"
 msgstr "Toodete arv"
 
-#: assets/admin.js:2354 assets/admin.js:2410
+#: assets/admin.js:2354 assets/admin.js:2443
 msgid "Off"
 msgstr "Väljas"
 
@@ -1022,7 +1030,7 @@ msgstr "Muu"
 msgid "Outlined"
 msgstr "Raamiga"
 
-#: assets/admin.js:2412
+#: assets/admin.js:2445
 msgid "Own JSON manifest"
 msgstr "Oma JSON-manifest"
 
@@ -1046,7 +1054,7 @@ msgstr "Parooli lähtestamine"
 msgid "Password reset link"
 msgstr "Parooli lähtestamise link"
 
-#: assets/admin.js:2543
+#: assets/admin.js:2576
 msgid "Paste the JSON first"
 msgstr "Kleebi kõigepealt JSON"
 
@@ -1090,7 +1098,7 @@ msgstr "Makseviisi nimi"
 msgid "Payment method:"
 msgstr "Makseviis:"
 
-#: assets/admin.js:2725
+#: assets/admin.js:2792
 msgid "Payment methods"
 msgstr "Makseviisid"
 
@@ -1146,11 +1154,11 @@ msgstr "Tooted (oma tabel)"
 msgid "Quantity"
 msgstr "Kogus"
 
-#: assets/admin.js:2531
+#: assets/admin.js:2564
 msgid "Reading the file failed"
 msgstr "Faili lugemine ebaõnnestus"
 
-#: assets/admin.js:2633
+#: assets/admin.js:2700
 msgid "Reloading the page…"
 msgstr "Laen lehe uuesti…"
 
@@ -1162,15 +1170,15 @@ msgstr "Eemalda"
 msgid "Renaming the update folder failed."
 msgstr "Uuenduse kausta ümbernimetamine ebaõnnestus."
 
-#: assets/admin.js:2796
+#: assets/admin.js:2863
 msgid "Reset"
 msgstr "Lähtesta"
 
-#: assets/admin.js:2796
+#: assets/admin.js:2863
 msgid "Reset the design"
 msgstr "Lähtesta kujundus"
 
-#: assets/admin.js:3677
+#: assets/admin.js:3744
 msgid "Reset the whole design to its defaults? This cannot be undone."
 msgstr "Kas lähtestada kogu kujundus vaikeväärtustele? Seda ei saa tagasi võtta."
 
@@ -1190,7 +1198,7 @@ msgstr "Read"
 msgid "SKU"
 msgstr "Tootekood"
 
-#: assets/admin.js:2795
+#: assets/admin.js:2862
 msgid "Save"
 msgstr "Salvesta"
 
@@ -1198,15 +1206,19 @@ msgstr "Salvesta"
 msgid "Save the key"
 msgstr "Salvesta võti"
 
-#: assets/admin.js:2428
+#: assets/admin.js:2408
+msgid "Save the rule"
+msgstr "Salvesta reegel"
+
+#: assets/admin.js:2461
 msgid "Save the source"
 msgstr "Salvesta allikas"
 
-#: assets/admin.js:2571 assets/admin.js:2610 assets/admin.js:3686 assets/admin.js:3745
+#: assets/admin.js:2604 assets/admin.js:2637 assets/admin.js:2677 assets/admin.js:3753 assets/admin.js:3812
 msgid "Saved"
 msgstr "Salvestatud"
 
-#: assets/admin.js:3747 assets/admin.js:3859
+#: assets/admin.js:3814 assets/admin.js:3926
 msgid "Saving failed"
 msgstr "Salvestamine ebaõnnestus"
 
@@ -1214,15 +1226,19 @@ msgstr "Salvestamine ebaõnnestus"
 msgid "Search for a variable…"
 msgstr "Otsi muutujat…"
 
-#: assets/admin.js:2794 assets/admin.js:3729
+#: assets/admin.js:2861 assets/admin.js:3796
 msgid "Send test email"
 msgstr "Saada testmeil"
 
-#: includes/class-wmd-ajax.php:990
+#: assets/admin.js:2396
+msgid "Sending rules"
+msgstr "Saatmise reeglid"
+
+#: includes/class-wmd-ajax.php:1007
 msgid "Sending the email failed. Check the shop's email settings."
 msgstr "Meili saatmine ebaõnnestus. Kontrolli poe meiliseadeid."
 
-#: assets/admin.js:3710
+#: assets/admin.js:3777
 msgid "Sending…"
 msgstr "Saadan…"
 
@@ -1230,11 +1246,11 @@ msgstr "Saadan…"
 msgid "Set password link (new account)"
 msgstr "Parooli seadmise link (uus konto)"
 
-#: assets/admin.js:2383
+#: assets/admin.js:2416
 msgid "Setting up updates needs permission to update plugins."
 msgstr "Uuenduste seadistamiseks on vaja õigust pluginaid uuendada."
 
-#: assets/admin.js:2727
+#: assets/admin.js:2794
 msgid "Settings"
 msgstr "Seaded"
 
@@ -1386,11 +1402,11 @@ msgstr "Selle kuu DeepL-i maht on otsas."
 msgid "The WooCommerce part of the canvas shows "
 msgstr "Kanvasel on WooCommerce'i osas "
 
-#: assets/admin.js:3697
+#: assets/admin.js:3764
 msgid "The design applies to emails"
 msgstr "Kujundus rakendub meilidele"
 
-#: assets/admin.js:3697
+#: assets/admin.js:3764
 msgid "The design is switched off"
 msgstr "Kujundus on välja lülitatud"
 
@@ -1402,23 +1418,23 @@ msgstr "Kujundus on kõigil kirjadel välja lülitatud. Saad selle Seaded alt uu
 msgid "The design is switched off on this email, so it goes out as WooCommerce sends it."
 msgstr "Sellel kirjal on kujundus välja lülitatud, seega läheb see välja nii, nagu WooCommerce selle saadab."
 
-#: assets/admin.js:3724
+#: assets/admin.js:3791
 msgid "The design was saved and the test email went to "
 msgstr "Kujundus salvestati ja testmeil läks aadressile "
 
-#: includes/class-wmd-admin.php:254
+#: includes/class-wmd-admin.php:257
 msgid "The designer needs JavaScript."
 msgstr "Kujundaja vajab JavaScripti."
 
-#: assets/admin.js:2469
+#: assets/admin.js:2502
 msgid "The file could not be read"
 msgstr "Faili ei õnnestunud lugeda"
 
-#: assets/admin.js:2738
+#: assets/admin.js:2805
 msgid "The footer is the same at the bottom of every email."
 msgstr "Jalus on kõigi meilide all ühesugune."
 
-#: assets/admin.js:2736
+#: assets/admin.js:2803
 msgid "The header is the same at the top of every email."
 msgstr "Päis on kõigi meilide ülaosas ühesugune."
 
@@ -1430,7 +1446,7 @@ msgstr "Logo viitab endiselt lähtepoe meediateegile — teises poes tasub see u
 msgid "The main switch for the whole plugin. Switched off, every email goes out as WooCommerce sends it. Whether the design reaches one particular email is decided by the switch on that email under Email content."
 msgstr "Kogu plugina peakraan. Väljas olekus läheb iga kiri välja nii, nagu WooCommerce selle saadab. Kas kujundus jõuab ühe kindla kirjani, otsustab selle kirja oma lüliti Kirja sisu all."
 
-#: assets/admin.js:2406
+#: assets/admin.js:2439
 msgid "The plugin is not on WordPress.org, so updates come straight from your GitHub releases. WordPress shows the update notice on the ordinary Plugins page too."
 msgstr "Plugin ei ole WordPress.org-is, seega uuendused tulevad otse sinu GitHubi väljalasetest. WordPress näitab uuendusteadet ka tavalisel Pluginad-lehel."
 
@@ -1438,15 +1454,15 @@ msgstr "Plugin ei ole WordPress.org-is, seega uuendused tulevad otse sinu GitHub
 msgid "The server did not answer in 10 seconds."
 msgstr "Server ei vastanud 10 sekundi jooksul."
 
-#: assets/admin.js:3854
+#: assets/admin.js:3921
 msgid "The server firewall blocked the request (HTTP 403). Ask your host to allow this address."
 msgstr "Serveri tulemüür blokeeris päringu (HTTP 403). Küsi majutajalt, et see aadress lubataks."
 
-#: assets/admin.js:3855
+#: assets/admin.js:3922
 msgid "The server replied unexpectedly (HTTP "
 msgstr "Server vastas ootamatult (HTTP "
 
-#: assets/admin.js:2662
+#: assets/admin.js:2729
 msgid "The source did not respond"
 msgstr "Allikast ei saanud vastust"
 
@@ -1514,7 +1530,7 @@ msgstr "Selles meilis on juba "
 msgid "This email does not come from an order, so the order variables have no value here."
 msgstr "See kiri ei käi tellimuse pealt, seega tellimuse muutujatel siin väärtust ei ole."
 
-#: assets/admin.js:2457
+#: assets/admin.js:2490
 msgid "This is not an Email Designer design file."
 msgstr "See ei ole Meilidisaineri kujundusfail."
 
@@ -1554,7 +1570,7 @@ msgstr "Tõlgin…"
 msgid "Translation service"
 msgstr "Tõlketeenus"
 
-#: assets/admin.js:2646
+#: assets/admin.js:2713
 msgid "Try again"
 msgstr "Proovi uuesti"
 
@@ -1574,11 +1590,11 @@ msgstr "Nimi allajoonitud"
 msgid "Unit price"
 msgstr "Ühiku hind"
 
-#: assets/admin.js:2784
+#: assets/admin.js:2851
 msgid "Unsaved changes"
 msgstr "Salvestamata muudatused"
 
-#: assets/admin.js:2700
+#: assets/admin.js:2767
 msgid "Unticked = always show. Tick the payment methods for which the block goes into the email — that way bank transfer instructions can go only to bank transfer orders."
 msgstr "Märkimata = näita alati. Märgi need makseviisid, mille puhul plokk kirja läheb — nii saab nt pangaülekande juhised panna ainult ülekandega tellimustele."
 
@@ -1586,15 +1602,15 @@ msgstr "Märkimata = näita alati. Märgi need makseviisid, mille puhul plokk ki
 msgid "Up"
 msgstr "Üles"
 
-#: assets/admin.js:2662
+#: assets/admin.js:2729
 msgid "Update "
 msgstr "Uuendus "
 
-#: assets/admin.js:2436
+#: assets/admin.js:2469
 msgid "Update now to version "
 msgstr "Uuenda kohe versioonile "
 
-#: assets/admin.js:2408
+#: assets/admin.js:2441
 msgid "Update source"
 msgstr "Uuenduste allikas"
 
@@ -1626,7 +1642,7 @@ msgstr "Käibemaks"
 msgid "Value or {{variable}}"
 msgstr "Väärtus või {{muutuja}}"
 
-#: assets/admin.js:2726
+#: assets/admin.js:2793
 msgid "Variables"
 msgstr "Muutujad"
 
@@ -1638,7 +1654,7 @@ msgstr "Variandid ja lisaväljad"
 msgid "View order"
 msgstr "Vaata tellimust"
 
-#: assets/admin.js:2698
+#: assets/admin.js:2765
 msgid "Visibility"
 msgstr "Nähtavus"
 
@@ -1650,7 +1666,7 @@ msgstr "Saime su tellimuse kätte ja asume seda kohe komplekteerima."
 msgid "What to show"
 msgstr "Mida näidata"
 
-#: assets/admin.js:2786
+#: assets/admin.js:2853
 msgid "What to show in the preview"
 msgstr "Mida eelvaates näidata"
 
@@ -1658,15 +1674,15 @@ msgstr "Mida eelvaates näidata"
 msgid "When to show the shipping address"
 msgstr "Millal tarneaadressi näidata"
 
-#: assets/admin.js:3705
+#: assets/admin.js:3772
 msgid "Where should the test email go?"
 msgstr "Kuhu testmeil saata?"
 
-#: assets/admin.js:2759
+#: assets/admin.js:2826
 msgid "Which language's content to edit"
 msgstr "Mille keele sisu muudad"
 
-#: assets/admin.js:2773
+#: assets/admin.js:2840
 msgid "Which order to fill the preview with"
 msgstr "Millise tellimuse andmetega eelvaadet täita"
 
@@ -1678,9 +1694,13 @@ msgstr "Laius (px)"
 msgid "Wonom Email Designer"
 msgstr "Wonom Meilidisainer"
 
-#: wonom-meilidisainer.php:79
+#: wonom-meilidisainer.php:81
 msgid "Wonom Email Designer needs WooCommerce to work. You can still use the designer, but emails are left untouched."
 msgstr "Wonom Meilidisainer vajab töötamiseks WooCommerce'i. Kujundajat saab kasutada, aga meilid jäävad muutmata."
+
+#: includes/class-wmd-rules.php:289
+msgid "Wonom Email Designer: the \"Order completed\" email was not sent because of the shipping method (%s)."
+msgstr "Wonom Meilidisainer: kirja „Tellimus täidetud“ ei saadetud tarneviisi tõttu (%s)."
 
 #: assets/admin.js:1539
 msgid "WooCommerce additional content at the end"
@@ -1690,7 +1710,7 @@ msgstr "WooCommerce'i lisatekst kirja lõpus"
 msgid "WooCommerce content could not be loaded"
 msgstr "WooCommerce'i sisu ei õnnestunud laadida"
 
-#: includes/class-wmd-ajax.php:436
+#: includes/class-wmd-ajax.php:453
 msgid "WooCommerce content could not be rendered."
 msgstr "WooCommerce'i sisu ei õnnestunud renderdada."
 
@@ -1702,7 +1722,7 @@ msgstr "WooCommerce'i sisu ei õnnestunud plokkideks võtta"
 msgid "WooCommerce content — you cannot edit this here"
 msgstr "WooCommerce'i enda sisu — seda siit muuta ei saa"
 
-#: includes/class-wmd-ajax.php:380
+#: includes/class-wmd-ajax.php:397
 msgid "WooCommerce is not active."
 msgstr "WooCommerce ei ole aktiivne."
 
@@ -1730,11 +1750,11 @@ msgstr "Väärtuse saab valida { } nupu alt — seal on ka selle tellimuse päri
 msgid "You do not have permission to update plugins."
 msgstr "Puuduvad õigused pluginate uuendamiseks."
 
-#: includes/class-wmd-ajax.php:42 includes/class-wmd-ajax.php:66 includes/class-wmd-ajax.php:86 includes/class-wmd-ajax.php:142
+#: includes/class-wmd-ajax.php:43 includes/class-wmd-ajax.php:67 includes/class-wmd-ajax.php:87 includes/class-wmd-ajax.php:159
 msgid "You do not have permission."
 msgstr "Puuduvad õigused."
 
-#: assets/admin.js:2621
+#: assets/admin.js:2688
 msgid "You have unsaved changes. Updating reloads the page and they will be lost. Continue?"
 msgstr "Sul on salvestamata muudatusi. Uuendamine laadib lehe uuesti ja need lähevad kaotsi. Jätkan?"
 
@@ -1746,7 +1766,7 @@ msgstr "Selle teksti leiad WooCommerce → Seaded → Meilid alt. Seal ei saa se
 msgid "Your note to the order"
 msgstr "Sinu märkus tellimusele"
 
-#: includes/class-wmd-ajax.php:979
+#: includes/class-wmd-ajax.php:996
 msgid "[TEST] %s"
 msgstr "[TEST] %s"
 
@@ -1774,7 +1794,7 @@ msgstr "kõigile"
 msgid "greeting, info"
 msgstr "tervitus, info"
 
-#: assets/admin.js:2662
+#: assets/admin.js:2729
 msgid "is available"
 msgstr "on saadaval"
 
@@ -1794,7 +1814,7 @@ msgstr "väljas"
 msgid "on"
 msgstr "sees"
 
-#: assets/admin.js:2421
+#: assets/admin.js:2454
 msgid "only for a private repository"
 msgstr "ainult privaatse hoidla puhul"
 
@@ -1806,7 +1826,7 @@ msgstr "näidissisu"
 msgid "the whole body"
 msgstr "terve keha"
 
-#: assets/admin.js:2417
+#: assets/admin.js:2450
 msgid "user/repository"
 msgstr "kasutaja/hoidla"
 

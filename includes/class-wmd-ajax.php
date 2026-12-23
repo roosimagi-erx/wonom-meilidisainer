@@ -30,6 +30,7 @@ class WMD_Ajax {
 		add_action( 'wp_ajax_wmd_update_now', array( __CLASS__, 'update_now' ) );
 		add_action( 'wp_ajax_wmd_translate', array( __CLASS__, 'translate' ) );
 		add_action( 'wp_ajax_wmd_save_mt', array( __CLASS__, 'save_mt' ) );
+		add_action( 'wp_ajax_wmd_save_rules', array( __CLASS__, 'save_rules' ) );
 	}
 
 	/**
@@ -130,6 +131,22 @@ class WMD_Ajax {
 		);
 
 		wp_send_json_success( array( 'mt' => WMD_Translate::save_settings( $input ) ) );
+	}
+
+	/**
+	 * Saatmise reegli salvestus: tarneviisid, mille puhul „Tellimus täidetud"
+	 * kirja ei saadeta. Ilma ühegi valikuta on reegel väljas.
+	 */
+	public static function save_rules() {
+		self::guard();
+
+		// Loendi puhastab WMD_Rules::clean_ids: alles jäävad ainult tarneviisi
+		// liigi kujuga väärtused.
+		$methods = isset( $_POST['methods'] ) ? (array) wp_unslash( $_POST['methods'] ) : array(); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- vt kommentaari.
+
+		WMD_Rules::save( $methods );
+
+		wp_send_json_success( array( 'rules' => WMD_Rules::for_js() ) );
 	}
 
 	/**

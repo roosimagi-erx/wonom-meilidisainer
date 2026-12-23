@@ -189,6 +189,9 @@ class WMD_Admin {
 				'canUpdate'   => current_user_can( 'update_plugins' ) ? 1 : 0,
 				'updates'     => WMD_Updater::settings(),
 				'mt'          => WMD_Translate::settings(),
+				// Saatmise reegel: tarneviisid, mille puhul „Tellimus täidetud"
+				// kirja ei saadeta, ja poe tarneviiside valik.
+				'rules'       => WMD_Rules::for_js(),
 				'pluginsUrl'  => admin_url( 'plugins.php' ),
 				// Tekstid ei käi enam siit läbi: skriptid kasutavad wp.i18n,
 				// nii on kõik tõlgitav ühest kohast ja üht teed pidi.

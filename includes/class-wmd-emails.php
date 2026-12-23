@@ -195,6 +195,15 @@ class WMD_Emails {
 	}
 
 	/**
+	 * Kas parasjagu käib kujundaja eelvaade või testmeil.
+	 *
+	 * @return bool
+	 */
+	public static function forced() {
+		return self::$forced;
+	}
+
+	/**
 	 * Kas kujundus on sisse lülitatud.
 	 *
 	 * @return bool

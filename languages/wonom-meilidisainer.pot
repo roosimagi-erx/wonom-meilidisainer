@@ -5,11 +5,11 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-18 07:44+0000\n"
+"POT-Creation-Date: 2026-12-23 10:12+0000\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: wonom-meilidisainer\n"
 
-#: assets/admin.js:2398
+#: assets/admin.js:2431
 msgid " (installed "
 msgstr ""
 
@@ -37,7 +37,7 @@ msgstr ""
 msgid "(no note)"
 msgstr ""
 
-#: assets/admin.js:3855
+#: assets/admin.js:3922
 msgid "). Check the server error log."
 msgstr ""
 
@@ -53,7 +53,7 @@ msgstr ""
 msgid ", not the real text"
 msgstr ""
 
-#: assets/admin.js:2396
+#: assets/admin.js:2429
 msgid ", source "
 msgstr ""
 
@@ -89,7 +89,7 @@ msgstr ""
 msgid "Accent colour (links)"
 msgstr ""
 
-#: assets/admin.js:2420
+#: assets/admin.js:2453
 msgid "Access token"
 msgstr ""
 
@@ -145,15 +145,15 @@ msgstr ""
 msgid "Automatic translation is not set up. You can add a DeepL key under Settings — the free tier is plenty for email templates."
 msgstr ""
 
-#: assets/admin.js:2405
+#: assets/admin.js:2438
 msgid "Automatic updates"
 msgstr ""
 
-#: assets/admin.js:2392
+#: assets/admin.js:2425
 msgid "Automatic updates are switched off."
 msgstr ""
 
-#: assets/admin.js:2398
+#: assets/admin.js:2431
 msgid "Available: "
 msgstr ""
 
@@ -185,7 +185,7 @@ msgstr ""
 msgid "Bold"
 msgstr ""
 
-#: assets/admin.js:2721
+#: assets/admin.js:2788
 msgid "Brand"
 msgstr ""
 
@@ -221,11 +221,11 @@ msgstr ""
 msgid "Change"
 msgstr ""
 
-#: assets/admin.js:2429 assets/admin.js:2667
+#: assets/admin.js:2462 assets/admin.js:2734
 msgid "Check now"
 msgstr ""
 
-#: assets/admin.js:2654
+#: assets/admin.js:2721
 msgid "Checking…"
 msgstr ""
 
@@ -233,7 +233,7 @@ msgstr ""
 msgid "Choose a file…"
 msgstr ""
 
-#: assets/admin.js:1217 assets/admin.js:1362 assets/admin.js:3772
+#: assets/admin.js:1217 assets/admin.js:1362 assets/admin.js:3839
 msgid "Choose image"
 msgstr ""
 
@@ -241,7 +241,7 @@ msgstr ""
 msgid "City"
 msgstr ""
 
-#: assets/admin.js:2680
+#: assets/admin.js:2747
 msgid "Click a block in the preview, or pick one from the list on the left, to make its settings appear here."
 msgstr ""
 
@@ -297,7 +297,7 @@ msgstr ""
 msgid "Could not fetch the WooCommerce content."
 msgstr ""
 
-#: assets/admin.js:2394
+#: assets/admin.js:2427
 msgid "Could not get a version from the source. Check the repository name, the release and the token."
 msgstr ""
 
@@ -361,7 +361,7 @@ msgstr ""
 msgid "DeepL refused the key. Check that you copied it whole."
 msgstr ""
 
-#: assets/admin.js:1225 assets/admin.js:1414 assets/admin.js:2711
+#: assets/admin.js:1225 assets/admin.js:1414 assets/admin.js:2778
 msgid "Delete"
 msgstr ""
 
@@ -369,7 +369,7 @@ msgstr ""
 msgid "Delete row"
 msgstr ""
 
-#: assets/admin.js:3457
+#: assets/admin.js:3524
 msgid "Delete this block?"
 msgstr ""
 
@@ -381,7 +381,7 @@ msgstr ""
 msgid "Design"
 msgstr ""
 
-#: assets/admin.js:2508
+#: assets/admin.js:2541
 msgid "Design downloaded"
 msgstr ""
 
@@ -389,7 +389,7 @@ msgstr ""
 msgid "Design emails"
 msgstr ""
 
-#: assets/admin.js:2484
+#: assets/admin.js:2517
 msgid "Design imported"
 msgstr ""
 
@@ -397,7 +397,7 @@ msgstr ""
 msgid "Design in use"
 msgstr ""
 
-#: assets/admin.js:2790
+#: assets/admin.js:2857
 msgid "Desktop"
 msgstr ""
 
@@ -417,6 +417,10 @@ msgstr ""
 msgid "Divider"
 msgstr ""
 
+#: assets/admin.js:2398
+msgid "Do not send the \"Order completed\" email for these shipping methods"
+msgstr ""
+
 #: includes/helpers.php:775
 msgid "Do not show"
 msgstr ""
@@ -433,7 +437,7 @@ msgstr ""
 msgid "Duplicate"
 msgstr ""
 
-#: assets/admin.js:2710
+#: assets/admin.js:2777
 msgid "Duplicate block"
 msgstr ""
 
@@ -449,11 +453,11 @@ msgstr ""
 msgid "Email background"
 msgstr ""
 
-#: assets/admin.js:1560 assets/admin.js:2724
+#: assets/admin.js:1560 assets/admin.js:2791
 msgid "Email content"
 msgstr ""
 
-#: assets/admin.js:2803
+#: assets/admin.js:2870
 msgid "Email preview"
 msgstr ""
 
@@ -465,11 +469,11 @@ msgstr ""
 msgid "Every variable you can use in the email."
 msgstr ""
 
-#: assets/admin.js:2662
+#: assets/admin.js:2729
 msgid "Everything is up to date"
 msgstr ""
 
-#: assets/admin.js:2396
+#: assets/admin.js:2429
 msgid "Everything is up to date — installed "
 msgstr ""
 
@@ -513,7 +517,7 @@ msgstr ""
 msgid "Font"
 msgstr ""
 
-#: assets/admin.js:2723
+#: assets/admin.js:2790
 msgid "Footer"
 msgstr ""
 
@@ -549,11 +553,11 @@ msgstr ""
 msgid "Get one free at deepl.com/pro-api — choose the free plan. A free key ends with :fx."
 msgstr ""
 
-#: assets/admin.js:2411
+#: assets/admin.js:2444
 msgid "GitHub release"
 msgstr ""
 
-#: assets/admin.js:2416
+#: assets/admin.js:2449
 msgid "GitHub repository"
 msgstr ""
 
@@ -565,7 +569,7 @@ msgstr ""
 msgid "HTML"
 msgstr ""
 
-#: assets/admin.js:2722
+#: assets/admin.js:2789
 msgid "Header"
 msgstr ""
 
@@ -625,7 +629,7 @@ msgstr ""
 msgid "Image"
 msgstr ""
 
-#: assets/admin.js:3762
+#: assets/admin.js:3829
 msgid "Image address"
 msgstr ""
 
@@ -657,7 +661,7 @@ msgstr ""
 msgid "Images side by side"
 msgstr ""
 
-#: assets/admin.js:2486
+#: assets/admin.js:2519
 msgid "Import failed"
 msgstr ""
 
@@ -665,7 +669,7 @@ msgstr ""
 msgid "Import the pasted JSON"
 msgstr ""
 
-#: assets/admin.js:2473
+#: assets/admin.js:2506
 msgid "Importing overwrites the whole current design — brand, header, footer, every email and the payment instructions. Continue?"
 msgstr ""
 
@@ -689,11 +693,11 @@ msgstr ""
 msgid "Installed version %s."
 msgstr ""
 
-#: assets/admin.js:2626
+#: assets/admin.js:2693
 msgid "Installing…"
 msgstr ""
 
-#: assets/admin.js:2438
+#: assets/admin.js:2471
 msgid "Installs the new version right here. The page reloads afterwards; save any unsaved changes first."
 msgstr ""
 
@@ -701,7 +705,7 @@ msgstr ""
 msgid "Internal shop emails"
 msgstr ""
 
-#: includes/class-wmd-ajax.php:898
+#: includes/class-wmd-ajax.php:915
 msgid "Invalid email address."
 msgstr ""
 
@@ -737,7 +741,7 @@ msgstr ""
 msgid "Last name"
 msgstr ""
 
-#: assets/admin.js:2774
+#: assets/admin.js:2841
 msgid "Latest order in the shop"
 msgstr ""
 
@@ -781,7 +785,7 @@ msgstr ""
 msgid "Link (optional), {{value}} = the value"
 msgstr ""
 
-#: assets/admin.js:3607
+#: assets/admin.js:3674
 msgid "Link address"
 msgstr ""
 
@@ -793,7 +797,7 @@ msgstr ""
 msgid "Link, for example the category address"
 msgstr ""
 
-#: assets/admin.js:1251 assets/admin.js:3263
+#: assets/admin.js:1251 assets/admin.js:3330
 msgid "Load product categories"
 msgstr ""
 
@@ -801,11 +805,11 @@ msgstr ""
 msgid "Load the WooCommerce content as blocks"
 msgstr ""
 
-#: includes/class-wmd-admin.php:251
+#: includes/class-wmd-admin.php:254
 msgid "Loading the designer…"
 msgstr ""
 
-#: assets/admin.js:1922 assets/admin.js:3255
+#: assets/admin.js:1922 assets/admin.js:3322
 msgid "Loading…"
 msgstr ""
 
@@ -833,7 +837,7 @@ msgstr ""
 msgid "Main heading size (px)"
 msgstr ""
 
-#: assets/admin.js:2424
+#: assets/admin.js:2457
 msgid "Manifest address"
 msgstr ""
 
@@ -849,7 +853,7 @@ msgstr ""
 msgid "Medium"
 msgstr ""
 
-#: assets/admin.js:2791
+#: assets/admin.js:2858
 msgid "Mobile"
 msgstr ""
 
@@ -921,8 +925,12 @@ msgstr ""
 msgid "Nothing is translated here yet — everything comes from %s."
 msgstr ""
 
-#: assets/admin.js:2679
+#: assets/admin.js:2746
 msgid "Nothing selected"
+msgstr ""
+
+#: assets/admin.js:2405
+msgid "Nothing ticked = every order gets the email, as before. With a method ticked, the email is left unsent when every shipping line of the order uses a ticked method — for example an order the customer collects, which is marked completed when the parcel is packed, not when it is on its way. Only this one email is held back: the order status and everything that follows from it stay the same, and the order gets a note. Orders without shipping (for example gift cards only) and all other emails are not affected. Needs the main switch \"Use the design on emails\" to be on."
 msgstr ""
 
 #: includes/helpers.php:944
@@ -933,7 +941,7 @@ msgstr ""
 msgid "Number of items"
 msgstr ""
 
-#: assets/admin.js:2354 assets/admin.js:2410
+#: assets/admin.js:2354 assets/admin.js:2443
 msgid "Off"
 msgstr ""
 
@@ -1021,7 +1029,7 @@ msgstr ""
 msgid "Outlined"
 msgstr ""
 
-#: assets/admin.js:2412
+#: assets/admin.js:2445
 msgid "Own JSON manifest"
 msgstr ""
 
@@ -1045,7 +1053,7 @@ msgstr ""
 msgid "Password reset link"
 msgstr ""
 
-#: assets/admin.js:2543
+#: assets/admin.js:2576
 msgid "Paste the JSON first"
 msgstr ""
 
@@ -1089,7 +1097,7 @@ msgstr ""
 msgid "Payment method:"
 msgstr ""
 
-#: assets/admin.js:2725
+#: assets/admin.js:2792
 msgid "Payment methods"
 msgstr ""
 
@@ -1145,11 +1153,11 @@ msgstr ""
 msgid "Quantity"
 msgstr ""
 
-#: assets/admin.js:2531
+#: assets/admin.js:2564
 msgid "Reading the file failed"
 msgstr ""
 
-#: assets/admin.js:2633
+#: assets/admin.js:2700
 msgid "Reloading the page…"
 msgstr ""
 
@@ -1161,15 +1169,15 @@ msgstr ""
 msgid "Renaming the update folder failed."
 msgstr ""
 
-#: assets/admin.js:2796
+#: assets/admin.js:2863
 msgid "Reset"
 msgstr ""
 
-#: assets/admin.js:2796
+#: assets/admin.js:2863
 msgid "Reset the design"
 msgstr ""
 
-#: assets/admin.js:3677
+#: assets/admin.js:3744
 msgid "Reset the whole design to its defaults? This cannot be undone."
 msgstr ""
 
@@ -1189,7 +1197,7 @@ msgstr ""
 msgid "SKU"
 msgstr ""
 
-#: assets/admin.js:2795
+#: assets/admin.js:2862
 msgid "Save"
 msgstr ""
 
@@ -1197,15 +1205,19 @@ msgstr ""
 msgid "Save the key"
 msgstr ""
 
-#: assets/admin.js:2428
+#: assets/admin.js:2408
+msgid "Save the rule"
+msgstr ""
+
+#: assets/admin.js:2461
 msgid "Save the source"
 msgstr ""
 
-#: assets/admin.js:2571 assets/admin.js:2610 assets/admin.js:3686 assets/admin.js:3745
+#: assets/admin.js:2604 assets/admin.js:2637 assets/admin.js:2677 assets/admin.js:3753 assets/admin.js:3812
 msgid "Saved"
 msgstr ""
 
-#: assets/admin.js:3747 assets/admin.js:3859
+#: assets/admin.js:3814 assets/admin.js:3926
 msgid "Saving failed"
 msgstr ""
 
@@ -1213,15 +1225,19 @@ msgstr ""
 msgid "Search for a variable…"
 msgstr ""
 
-#: assets/admin.js:2794 assets/admin.js:3729
+#: assets/admin.js:2861 assets/admin.js:3796
 msgid "Send test email"
 msgstr ""
 
-#: includes/class-wmd-ajax.php:990
+#: assets/admin.js:2396
+msgid "Sending rules"
+msgstr ""
+
+#: includes/class-wmd-ajax.php:1007
 msgid "Sending the email failed. Check the shop's email settings."
 msgstr ""
 
-#: assets/admin.js:3710
+#: assets/admin.js:3777
 msgid "Sending…"
 msgstr ""
 
@@ -1229,11 +1245,11 @@ msgstr ""
 msgid "Set password link (new account)"
 msgstr ""
 
-#: assets/admin.js:2383
+#: assets/admin.js:2416
 msgid "Setting up updates needs permission to update plugins."
 msgstr ""
 
-#: assets/admin.js:2727
+#: assets/admin.js:2794
 msgid "Settings"
 msgstr ""
 
@@ -1385,11 +1401,11 @@ msgstr ""
 msgid "The WooCommerce part of the canvas shows "
 msgstr ""
 
-#: assets/admin.js:3697
+#: assets/admin.js:3764
 msgid "The design applies to emails"
 msgstr ""
 
-#: assets/admin.js:3697
+#: assets/admin.js:3764
 msgid "The design is switched off"
 msgstr ""
 
@@ -1401,23 +1417,23 @@ msgstr ""
 msgid "The design is switched off on this email, so it goes out as WooCommerce sends it."
 msgstr ""
 
-#: assets/admin.js:3724
+#: assets/admin.js:3791
 msgid "The design was saved and the test email went to "
 msgstr ""
 
-#: includes/class-wmd-admin.php:254
+#: includes/class-wmd-admin.php:257
 msgid "The designer needs JavaScript."
 msgstr ""
 
-#: assets/admin.js:2469
+#: assets/admin.js:2502
 msgid "The file could not be read"
 msgstr ""
 
-#: assets/admin.js:2738
+#: assets/admin.js:2805
 msgid "The footer is the same at the bottom of every email."
 msgstr ""
 
-#: assets/admin.js:2736
+#: assets/admin.js:2803
 msgid "The header is the same at the top of every email."
 msgstr ""
 
@@ -1429,7 +1445,7 @@ msgstr ""
 msgid "The main switch for the whole plugin. Switched off, every email goes out as WooCommerce sends it. Whether the design reaches one particular email is decided by the switch on that email under Email content."
 msgstr ""
 
-#: assets/admin.js:2406
+#: assets/admin.js:2439
 msgid "The plugin is not on WordPress.org, so updates come straight from your GitHub releases. WordPress shows the update notice on the ordinary Plugins page too."
 msgstr ""
 
@@ -1437,15 +1453,15 @@ msgstr ""
 msgid "The server did not answer in 10 seconds."
 msgstr ""
 
-#: assets/admin.js:3854
+#: assets/admin.js:3921
 msgid "The server firewall blocked the request (HTTP 403). Ask your host to allow this address."
 msgstr ""
 
-#: assets/admin.js:3855
+#: assets/admin.js:3922
 msgid "The server replied unexpectedly (HTTP "
 msgstr ""
 
-#: assets/admin.js:2662
+#: assets/admin.js:2729
 msgid "The source did not respond"
 msgstr ""
 
@@ -1513,7 +1529,7 @@ msgstr ""
 msgid "This email does not come from an order, so the order variables have no value here."
 msgstr ""
 
-#: assets/admin.js:2457
+#: assets/admin.js:2490
 msgid "This is not an Email Designer design file."
 msgstr ""
 
@@ -1553,7 +1569,7 @@ msgstr ""
 msgid "Translation service"
 msgstr ""
 
-#: assets/admin.js:2646
+#: assets/admin.js:2713
 msgid "Try again"
 msgstr ""
 
@@ -1573,11 +1589,11 @@ msgstr ""
 msgid "Unit price"
 msgstr ""
 
-#: assets/admin.js:2784
+#: assets/admin.js:2851
 msgid "Unsaved changes"
 msgstr ""
 
-#: assets/admin.js:2700
+#: assets/admin.js:2767
 msgid "Unticked = always show. Tick the payment methods for which the block goes into the email — that way bank transfer instructions can go only to bank transfer orders."
 msgstr ""
 
@@ -1585,15 +1601,15 @@ msgstr ""
 msgid "Up"
 msgstr ""
 
-#: assets/admin.js:2662
+#: assets/admin.js:2729
 msgid "Update "
 msgstr ""
 
-#: assets/admin.js:2436
+#: assets/admin.js:2469
 msgid "Update now to version "
 msgstr ""
 
-#: assets/admin.js:2408
+#: assets/admin.js:2441
 msgid "Update source"
 msgstr ""
 
@@ -1625,7 +1641,7 @@ msgstr ""
 msgid "Value or {{variable}}"
 msgstr ""
 
-#: assets/admin.js:2726
+#: assets/admin.js:2793
 msgid "Variables"
 msgstr ""
 
@@ -1637,7 +1653,7 @@ msgstr ""
 msgid "View order"
 msgstr ""
 
-#: assets/admin.js:2698
+#: assets/admin.js:2765
 msgid "Visibility"
 msgstr ""
 
@@ -1649,7 +1665,7 @@ msgstr ""
 msgid "What to show"
 msgstr ""
 
-#: assets/admin.js:2786
+#: assets/admin.js:2853
 msgid "What to show in the preview"
 msgstr ""
 
@@ -1657,15 +1673,15 @@ msgstr ""
 msgid "When to show the shipping address"
 msgstr ""
 
-#: assets/admin.js:3705
+#: assets/admin.js:3772
 msgid "Where should the test email go?"
 msgstr ""
 
-#: assets/admin.js:2759
+#: assets/admin.js:2826
 msgid "Which language's content to edit"
 msgstr ""
 
-#: assets/admin.js:2773
+#: assets/admin.js:2840
 msgid "Which order to fill the preview with"
 msgstr ""
 
@@ -1677,8 +1693,12 @@ msgstr ""
 msgid "Wonom Email Designer"
 msgstr ""
 
-#: wonom-meilidisainer.php:79
+#: wonom-meilidisainer.php:81
 msgid "Wonom Email Designer needs WooCommerce to work. You can still use the designer, but emails are left untouched."
+msgstr ""
+
+#: includes/class-wmd-rules.php:289
+msgid "Wonom Email Designer: the \"Order completed\" email was not sent because of the shipping method (%s)."
 msgstr ""
 
 #: assets/admin.js:1539
@@ -1689,7 +1709,7 @@ msgstr ""
 msgid "WooCommerce content could not be loaded"
 msgstr ""
 
-#: includes/class-wmd-ajax.php:436
+#: includes/class-wmd-ajax.php:453
 msgid "WooCommerce content could not be rendered."
 msgstr ""
 
@@ -1701,7 +1721,7 @@ msgstr ""
 msgid "WooCommerce content — you cannot edit this here"
 msgstr ""
 
-#: includes/class-wmd-ajax.php:380
+#: includes/class-wmd-ajax.php:397
 msgid "WooCommerce is not active."
 msgstr ""
 
@@ -1729,11 +1749,11 @@ msgstr ""
 msgid "You do not have permission to update plugins."
 msgstr ""
 
-#: includes/class-wmd-ajax.php:42 includes/class-wmd-ajax.php:66 includes/class-wmd-ajax.php:86 includes/class-wmd-ajax.php:142
+#: includes/class-wmd-ajax.php:43 includes/class-wmd-ajax.php:67 includes/class-wmd-ajax.php:87 includes/class-wmd-ajax.php:159
 msgid "You do not have permission."
 msgstr ""
 
-#: assets/admin.js:2621
+#: assets/admin.js:2688
 msgid "You have unsaved changes. Updating reloads the page and they will be lost. Continue?"
 msgstr ""
 
@@ -1745,7 +1765,7 @@ msgstr ""
 msgid "Your note to the order"
 msgstr ""
 
-#: includes/class-wmd-ajax.php:979
+#: includes/class-wmd-ajax.php:996
 msgid "[TEST] %s"
 msgstr ""
 
@@ -1773,7 +1793,7 @@ msgstr ""
 msgid "greeting, info"
 msgstr ""
 
-#: assets/admin.js:2662
+#: assets/admin.js:2729
 msgid "is available"
 msgstr ""
 
@@ -1793,7 +1813,7 @@ msgstr ""
 msgid "on"
 msgstr ""
 
-#: assets/admin.js:2421
+#: assets/admin.js:2454
 msgid "only for a private repository"
 msgstr ""
 
@@ -1805,7 +1825,7 @@ msgstr ""
 msgid "the whole body"
 msgstr ""
 
-#: assets/admin.js:2417
+#: assets/admin.js:2450
 msgid "user/repository"
 msgstr ""
 

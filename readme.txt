@@ -4,7 +4,7 @@ Tags: woocommerce, email, template, editor, transactional
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.18
+Stable tag: 1.0.19
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -26,6 +26,7 @@ Wonom Email Designer gives WooCommerce transactional emails your brand look, wit
 * **Live preview** — every change is on screen at once, in desktop and mobile view.
 * **Test email** — sends the real WooCommerce email, but to a test address.
 * **Export and import** — the whole design in one file, to move it to another shop.
+* **Sending rules** — the "Order completed" email can be left unsent for chosen shipping methods, for example for orders the customer collects. Off by default.
 * **Switches** — each email has its own: switched off, that email goes out exactly as WooCommerce sends it, and everything you built stays saved. The main switch under Settings turns the whole takeover off at once and the WooCommerce default templates come back.
 
 = Languages =
@@ -75,6 +76,13 @@ Emails go back to the WooCommerce default design. Your design stays in the datab
 == Changelog ==
 
 Entries up to 0.23.0 are in Estonian — that was the source language until 0.24.0.
+
+= 1.0.19 =
+* **New setting: no "Order completed" email for chosen shipping methods.** A shop that marks a collected order completed when the parcel is packed does not want the customer to get the standard "Order completed" email at that moment — the parcel is not on its way, and the shop sends its own "ready to collect" message. Under Settings → "Sending rules" you can now tick the shipping methods (for example Local pickup) for which this one email is not sent. **Nothing is ticked by default, so installing the update changes nothing.**
+* The email is held back only when every shipping line of the order uses a ticked method. An order with another shipping method next to it, and an order with no shipping at all (for example gift cards only), get the email as before.
+* Only the sending of this one email is stopped. The order still becomes "Completed", and everything that follows from the status — stock, invoices, other plugins — works as before. All other emails (order confirmation, refund, customer note and so on) are untouched. The order gets a note saying the email was not sent and why.
+* The rule is the same for every order language. It is a setting of its own, not a part of the design, so importing a design from another shop never switches it on. It needs the main switch "Use the design on emails" to be on, and the designer's test email ignores it.
+* For developers: the filter `wmd_skip_completed_email` (`$skip`, `$order`) has the last word on a single order.
 
 = 1.0.18 =
 * **New variable: `{{montonio_tracking_link}}`** — the ready-made tracking link of a Montonio shipment. The Montonio plugin saves the link on the order together with the tracking code (the `_montonio_tracking_info` field), but only the code could be read from that field, so the link had to be put together from the code. Montonio has announced that such self-made links stop working. In the "Order details (table)" block keep the code as the row's value and write `{{montonio_tracking_link}}` in the row's link field. With several parcels the first link is used. The link is never built from the code: when the order has no saved link, the variable is empty.
